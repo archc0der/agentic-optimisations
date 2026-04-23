@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+streamlit
+sentence-transformers
+transformers
+torch
+pydantic
+pytest
+requests
+accelerate
+httpx
+numpy
