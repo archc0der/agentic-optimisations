@@ -1,5 +1,35 @@
+```gitignore
+# Python
 __pycache__/
 *.pyc
-cache.db
-test_cache.db
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.python-version
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+*.pot
+*.po
+*~
 .pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Testing
+.coverage*
+htmlcov/
+.cov/
+coverage/
+```
